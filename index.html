@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clínica de Estética</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-white text-gray-800">
+
+    <!-- HERO -->
+    <section class="bg-pink-100 py-16 px-6 text-center">
+        <div class="max-w-2xl mx-auto">
+            <h1 class="text-4xl font-bold text-pink-600 mb-4">Beleza Viva</h1>
+            <p class="text-lg mb-6">Você merece se sentir bem na sua própria pele. Agende agora sua transformação!!</p>
+            <a href="#contato" class="bg-pink-600 text-white px-6 py-3 rounded-full hover:bg-pink-700 transition">Quero
+                agendar</a>
+        </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section class="py-16 px-6 bg-white">
+        <h2 class="text-3xl font-semibold text-center text-pink-600 mb-10">Nossos Serviços</h2>
+        <div class="max-w-5xl mx-auto grid md:grid-cols-3 gap-8">
+            <div class="shadow-lg rounded-lg overflow-hidden">
+                <img src="/assets/img/tratamento1.jpg" alt="Limpeza de pele" />
+                <div class="p-4">
+                    <h3 class="text-xl font-bold mb-2">Limpeza de pele</h3>
+                    <p>Remove impurezas, controla oleosidade e melhora o aspecto da pele.</p>
+                </div>
+            </div>
+            <div class="shadow-lg rounded-lg overflow-hidden">
+                <img src="/assets/img/tratamento2.jpg" alt="massagem" />
+                <div class="p-4">
+                    <h3 class="text-xl font-bold mb-2">Massagem Modeladora</h3>
+                    <p>Reduza medidas e melhore a circulação com nossos especialistas.</p>
+                </div>
+            </div>
+            <div class="shadow-lg rounded-lg overflow-hidden">
+                <img src="/assets/img/cliente-feliz.jpg" alt="Drenagem linfática" />
+                <div class="p-4">
+                    <h3 class="text-xl font-bold mb-2">Drenagem linfática</h3>
+                    <p>Eficiência, conforto e resultados visíveis em poucas sessões.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIFERENCIAIS -->
+    <section class="bg-pink-50 py-16 px-6">
+        <h2 class="text-3xl font-semibold text-center text-pink-600 mb-10">Por que escolher nossa clínica?</h2>
+        <div class="max-w-4xl mx-auto grid md:grid-cols-3 gap-8 text-center">
+            <div>
+                <span class="text-pink-600 text-4xl">💆‍♀️</span>
+                <h3 class="font-bold mt-2">Atendimento personalizado</h3>
+                <p>Você é única, e seu tratamento também.</p>
+            </div>
+            <div>
+                <span class="text-pink-600 text-4xl">🌟</span>
+                <h3 class="font-bold mt-2">+500 clientes satisfeitas</h3>
+                <p>Experiência e resultados que falam por si.</p>
+            </div>
+            <div>
+                <span class="text-pink-600 text-4xl">📍</span>
+                <h3 class="font-bold mt-2">Localização privilegiada</h3>
+                <p>Perto de você, com fácil acesso.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section class="bg-white py-16 px-6">
+        <h2 class="text-3xl font-semibold text-center text-pink-600 mb-10">O que nossas clientes dizem</h2>
+        <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-6">
+            <div class="bg-pink-50 p-6 rounded-lg shadow">
+                <p class="italic">“Fiz limpeza de pele e o resultado foi incrível. Atendimento nota 10!”</p>
+                <p class="mt-4 font-semibold">— Mariana R.</p>
+            </div>
+            <div class="bg-pink-50 p-6 rounded-lg shadow">
+                <p class="italic">“A clínica é linda, super acolhedora. Já estou na terceira sessão de laser!”</p>
+                <p class="mt-4 font-semibold">— Fernanda L.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ANTES E DEPOIS -->
+    <section class="py-16 px-6 bg-pink-100">
+        <h2 class="text-3xl font-semibold text-center text-pink-600 mb-10">Resultados Reais</h2>
+        <div class="max-w-xl mx-auto">
+            <img src="assets/img/tst.png" alt="Antes" class="rounded-lg shadow mx-auto block " />
+        </div>
+    </section>
+
+    <!-- FORMULÁRIO -->
+    <section id="contato" class="bg-white py-16 px-6">
+        <h2 class="text-3xl font-semibold text-center text-pink-600 mb-10">Agende sua avaliação</h2>
+        <form class="max-w-xl mx-auto grid gap-4">
+            <input type="text" placeholder="Nome" class="border border-pink-300 p-3 rounded" />
+            <input type="email" placeholder="E-mail" class="border border-pink-300 p-3 rounded" />
+            <input type="tel" placeholder="Telefone" class="border border-pink-300 p-3 rounded" />
+            <select class="border border-pink-300 p-3 rounded">
+                <option>Selecione um serviço</option>
+                <option>Limpeza de pele</option>
+                <option>Depilação a laser</option>
+                <option>Drenagem linfática</option>
+            </select>
+            <button class="bg-pink-600 text-white py-3 rounded hover:bg-pink-700 transition">Enviar</button>
+        </form>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer class="bg-pink-600 text-white py-6 text-center">
+        <p>&copy; 2025 Clínica de Estética. Todos os direitos reservados.</p>
+        <p class="mt-2">
+            <a href="https://wa.me/SEUNUMERO" class="underline">Fale conosco pelo WhatsApp</a>
+        </p>
+    </footer>
+
+</body>
+
+</html>
